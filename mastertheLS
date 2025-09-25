@@ -1,0 +1,4 @@
+#!/bin/bash
+
+# List files, ignore hidden ones, order by access time (newest first), separate>
+ls -AtF | grep -v '^\.|^\.\/$' | tr '\n' ',' | sed 's/,$//'
